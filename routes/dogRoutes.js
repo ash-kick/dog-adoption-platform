@@ -5,7 +5,6 @@ const authenticateToken = require("../middlewares/authMiddleware");
 const dogController = require("../controllers/dogController");
 
 // ALL ROUTES RELATED TO DOG DATA
-// NEED TO COMMENT THIS BACK LATER, FOR TESTING NO AUTH
 router.use(authenticateToken);
 
 //POST register/create new dog with this user as the

@@ -156,7 +156,6 @@ describe("Testing dog related API endpoints with valid credentials", () => {
           await Dog.deleteMany({ originalOwner: userId });
           await User.deleteOne({ _id: userId });
           await User.deleteOne({ _id: adoptUserId });
-          // NEED TO ADD DELETE SECOND USER/OTHER DOGS
 
           await mongoose.connection.close();
      });
